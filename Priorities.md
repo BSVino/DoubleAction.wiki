@@ -4,7 +4,7 @@
 1. Rat race should set the player back one if they die, not restart the whole race
 1. Finish Bomber and get her in the game
 
-- Doves of Fury
+## Doves of Fury
 
 * A drugs suitcase
 * Plan D weapon
