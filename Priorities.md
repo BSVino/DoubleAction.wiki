@@ -10,7 +10,7 @@ Cement ourselves in the halls of legend with the kickassingest old school mod th
 
 ## Doves of Fury
 
-* A drugs suitcase
+* Can of soda/drugs (redundant with out of combat health regeneration. Cancel?)
 * Plan D weapon
 * Player objectives improvements
 * Reduce max players per server
