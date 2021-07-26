@@ -6,6 +6,7 @@ Cement ourselves in the halls of legend with the kickassingest old school mod th
 1. Achievements
 1. Rat race should set the player back one if they die, not restart the whole race
 1. Finish Bomber and get her in the game
+1. Out of combat regenerating health
 
 ## Doves of Fury
 
