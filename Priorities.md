@@ -1,0 +1,14 @@
+# Engineering required
+
+1. Finish Bomber and get her in the game
+1. Rat race should set someone back one
+1. A drugs suitcase
+1. Plan D weapon
+1. Player objectives improvements
+1. Reduce max players per server
+1. Classes/skills become abilities with cooldowns
+1. Reduce game pace - eg slower movement, longer TTK
+1. Achievements
+
+# No engineering required
+1. New maps
