@@ -6,12 +6,13 @@
 
 - Doves of Fury
 
-1. A drugs suitcase
-1. Plan D weapon
-1. Player objectives improvements
-1. Reduce max players per server
-1. Classes/skills become abilities with cooldowns
-1. Reduce game pace - eg slower movement, longer TTK
+* A drugs suitcase
+* Plan D weapon
+* Player objectives improvements
+* Reduce max players per server
+* Classes/skills become abilities with cooldowns
+* Reduce game pace - eg slower movement, longer TTK
+* Workshop/hats
 
 # No engineering required
 1. New maps
