@@ -1,3 +1,6 @@
+# Goal
+Cement ourselves in the halls of legend with the kickassingest old school mod there ever was.
+
 # Engineering required
 
 1. Achievements
