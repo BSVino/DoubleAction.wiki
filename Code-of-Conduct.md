@@ -33,13 +33,13 @@ Be respectful. Not all of us will agree all the time, but disagreement is no exc
 
 Be careful in the words that you choose and be kind to others. Do not insult or put down other participants. Harassment and other exclusionary behavior aren't acceptable. This includes, but is not limited to:
 
-• Violent threats or language directed against another person.
-• Discriminatory jokes and language.
-• Posting sexually explicit or violent material.
-• Posting (or threatening to post) other people's personally identifying information ("doxing").
-• Personal insults, especially those using racist or sexist terms.
-• Unwelcome sexual attention.
-• Advocating for, or encouraging, any of the above behavior.
+* Violent threats or language directed against another person.
+* Discriminatory jokes and language.
+* Posting sexually explicit or violent material.
+* Posting (or threatening to post) other people's personally identifying information ("doxing").
+* Personal insults, especially those using racist or sexist terms.
+* Unwelcome sexual attention.
+* Advocating for, or encouraging, any of the above behavior.
 
 In general, if someone asks you to stop, then stop. Persisting in such behavior after being asked to stop is considered harassment.
 
