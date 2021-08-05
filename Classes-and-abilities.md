@@ -44,7 +44,9 @@ _Slow Motion_: (C) 20s cooldown. 2 seconds of slow motion.
 
 
 # Ability brainstorm
-Let's list all the abilities we can think of that would have gameplay affects
+Let's list all the abilities we can think of that would have gameplay affects.
+
+One thing we are assuming here is that all players have the same amount of health - making that a variable could have big implications.
 
 ## Passive abilities
 * Faster run speed
@@ -75,6 +77,7 @@ Let's list all the abilities we can think of that would have gameplay affects
 * Super duper ninja stars
 * Throw a bladed boomerang or smth
 * Airstrike/broken arrow
+* Latch on to someone and fling over to them
 
 ## Things to avoid
 * Stuns
