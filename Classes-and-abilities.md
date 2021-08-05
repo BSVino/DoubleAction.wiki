@@ -4,6 +4,8 @@ All classes have:
 * one class-specific passive
 * one class-specific ability on G
 
+Note: Grenades will no longer be available to any class other than Nitrophiliac under this system. Nitrophiliacs can't pick up each others grenades.
+
 _Slow Motion_: (C) 20s cooldown. 2 seconds of slow motion. Every 10 style points accrued reduces the cooldown by 1 second.
 
 # Marksman
@@ -12,9 +14,9 @@ _Slow Motion_: (C) 20s cooldown. 2 seconds of slow motion. Every 10 style points
 * **Ability**: _Plan D_ (G) 8s cooldown. Player whips out a little derringer and shoots it for a lot of damage.
 
 # Bouncer:
-* **Passive**: Increased brawl damage and rate of fire, faster run speed, reduced brawl immobilization
+* **Passive**: Increased brawl damage and rate of fire, ~~faster run speed~~, reduced brawl immobilization
 * **Activation**: Brawl attacks deal more damage
-* **Ability**: SUPER PUNCH
+* **Ability**: _Super Punch_ (G) 8s cooldown. The player surges forward, punching and dealing damage to any enemies in their path. It's like Vi's Q.
 
 # Reflexes:
 * **Passive**: Slow motion is replaced with super-slow motion that lasts for a moment longer
@@ -27,6 +29,6 @@ _Slow Motion_: (C) 20s cooldown. 2 seconds of slow motion. Every 10 style points
 * **Ability**:
 
 # Nitrophiliac:
-* **Passive**: 
+* **Passive**: Gaining style with grenade damage reduces the timer on _Grenade_.
 * **Activation**: Gain a charge of _Grenade_.
 * **Active**: _Grenade_ (G) 2 charges, 10s recharge. Throw a grenade.
