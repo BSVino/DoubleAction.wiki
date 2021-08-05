@@ -15,7 +15,7 @@ _Slow Motion_: 20s cooldown. (Press C) 2 seconds of slow motion. Every 10 style 
 * **Ability**: SUPER PUNCH
 
 # Reflexes:
-* **Passive**: Slow motion is replaced with super-slow motion for a moment longer
+* **Passive**: Slow motion is replaced with super-slow motion that lasts for a moment longer
 * **Ability**:
 
 # Athlete
