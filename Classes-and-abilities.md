@@ -19,7 +19,7 @@ _Slow Motion_: 20s cooldown. (Press C) 2 seconds of slow motion. Every 10 style 
 * **Ability**:
 
 # Athlete
-* **Passive**: Farther dives, faster run speed, longer slides, +2 wall flips per stunt
+* **Passive**: Farther dives, faster run speed, longer slides, +2 wall flips per stunt **NEW** iframes during dives
 * **Ability**:
 
 # Nitrophiliac:
