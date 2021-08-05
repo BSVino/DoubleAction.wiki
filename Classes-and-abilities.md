@@ -2,7 +2,7 @@ All classes: 2 seconds of slowmo on a cooldown. Accruing style removes some of t
 
 # Marksman
 * **Passive**: Improved weapon accuracy, reduced recoil, faster reload
-* **Ability**:
+* **Ability**: Something like Samira's R or Lucian's R, but probably not aimbot like S76's Q
 
 # Bouncer:
 * **Passive**: Increased brawl damage and rate of fire, faster run speed, reduced brawl immobilization
