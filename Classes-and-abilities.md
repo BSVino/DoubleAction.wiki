@@ -7,9 +7,9 @@ All classes have:
 _Slow Motion_: (G) 20s cooldown. 2 seconds of slow motion. Every 10 style points accrued reduces the cooldown by 1 second.
 
 # Marksman
-* **Passive**: Improved weapon accuracy, reduced recoil, faster reload
-* **Activation**: Aim-in becomes available for all weapons
-* **Ability**: Something like Samira's R or Lucian's R, but probably not aimbot like S76's Q
+* **Passive**: Improved weapon accuracy, reduced recoil, faster reload.
+* **Activation**: _Bullet Storm_ Until the bar is depleted, the player fires higher-damage shots and doesn't need to reload.
+* **Ability**: _Plan D_ (C) 8s cooldown. Player whips out a little derringer and shoots it for a lot of damage.
 
 # Bouncer:
 * **Passive**: Increased brawl damage and rate of fire, faster run speed, reduced brawl immobilization
