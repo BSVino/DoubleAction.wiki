@@ -66,12 +66,13 @@ Let's list all the abilities we can think of that would have gameplay affects
 * Total nade invulnerability for n time
 * Full heal
 * Mad fire rate increase
-* Pull out a special gun for one clip (machine gun)
+* Pull out a special gun for one clip (machine gun, bazooka)
 * Super slow
 * Falcon PAWNCH
 * Go invisible
 * Super duper ninja stars
 * Throw a bladed boomerang or smth
+* Airstrike/broken arrow
 
 ## Things to avoid
 * Stuns
