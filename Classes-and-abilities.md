@@ -78,6 +78,8 @@ One thing we are assuming here is that all players have the same amount of healt
 * Throw a bladed boomerang or smth
 * Airstrike/broken arrow
 * Latch on to someone and fling over to them
+* Aoe damage
+* Damage along a line
 
 ## Things to avoid
 * Stuns
