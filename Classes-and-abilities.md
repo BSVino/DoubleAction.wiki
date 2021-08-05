@@ -26,16 +26,16 @@ _Slow Motion_: (C) 20s cooldown. 2 seconds of slow motion.
 * **Ability**: _Super Punch_ (G) 8s cooldown. The player surges forward, punching and dealing damage to any enemies in their path. It's like Vi's Q but without the charge.
 
 # Reflexes:
-* **Passive**:  Every 10 style points accrued reduces the cooldown of _Slow Motion_ by 1 second.
-* **Activation**: Slowmo ability lasts longer
-* **Ability**:
+* **Passive**: The player moves faster and their bullets travel faster while in slowmo.
+* **Activation**: _Golden Time_ When in slow motion, the player's hands and fists are golden. All damage dealt during slow motion is Golden Damage. _Slow Motion_ lasts 1 second longer.
+* **Ability**: A dash?
 
 # Athlete
-* **Passive**: Farther dives, faster run speed, longer slides, +2 wall flips per stunt **NEW** iframes during dives
-* **Activation**: Passive bonuses doubled
-* **Ability**:
+* **Passive**: Player receives iframes during dives.
+* **Activation**: _Golden Feet_ The player dives farther, run speed is increased, slide speed is increased, and has +2 wall flips per stunt.
+* **Ability**: A new stunt
 
 # Nitrophiliac:
 * **Passive**: Gaining style with grenade damage reduces the timer on _Grenade_.
-* **Activation**: Gain a charge of _Grenade_.
+* **Activation**: _Golden Grenade_ Your next grenade deals Golden Damage.
 * **Active**: _Grenade_ (G) 2 charges, 10s recharge. Throw a grenade.
