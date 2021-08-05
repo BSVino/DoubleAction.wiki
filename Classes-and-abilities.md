@@ -4,12 +4,12 @@ All classes have:
 * one class-specific passive
 * one class-specific ability on G
 
-_Slow Motion_: (G) 20s cooldown. 2 seconds of slow motion. Every 10 style points accrued reduces the cooldown by 1 second.
+_Slow Motion_: (C) 20s cooldown. 2 seconds of slow motion. Every 10 style points accrued reduces the cooldown by 1 second.
 
 # Marksman
 * **Passive**: Improved weapon accuracy, reduced recoil, faster reload.
-* **Activation**: _Bullet Storm_ Until the bar is depleted, the player fires higher-damage shots and doesn't need to reload.
-* **Ability**: _Plan D_ (C) 8s cooldown. Player whips out a little derringer and shoots it for a lot of damage.
+* **Activation**: _Golden Guns_ Until the bar is depleted, the player's firearms are golden. They deal higher-damage shots and don't need to reload.
+* **Ability**: _Plan D_ (G) 8s cooldown. Player whips out a little derringer and shoots it for a lot of damage.
 
 # Bouncer:
 * **Passive**: Increased brawl damage and rate of fire, faster run speed, reduced brawl immobilization
