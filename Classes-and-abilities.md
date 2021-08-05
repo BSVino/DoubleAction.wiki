@@ -85,3 +85,5 @@ One thing we are assuming here is that all players have the same amount of healt
 * Stuns
 * Random crits
 * Anything that interrupts an enemy players movement
+
+Maybe we just have 5 classes but multiple characters per class, each with a little flavour. So, multiple characters could be in the SlowMo class and have super slowmo, but one character sets slowmo traps and another has faster bullets during slowmo. Two characters in the brawler class both get increased brawl damage but one has Falcon punch the other has fists of fury for fifteen seconds.
