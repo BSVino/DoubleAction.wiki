@@ -70,3 +70,8 @@ Let's list all the abilities we can think of that would have gameplay affects
 * Super slow
 * Falcon PAWNCH
 * Go invisible
+
+## Things to avoid
+* Stuns
+* Random crits
+* Anything that interrupts an enemy players movement
