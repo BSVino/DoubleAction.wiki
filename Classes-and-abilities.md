@@ -70,6 +70,8 @@ Let's list all the abilities we can think of that would have gameplay affects
 * Super slow
 * Falcon PAWNCH
 * Go invisible
+* Super duper ninja stars
+* Throw a bladed boomerang or smth
 
 ## Things to avoid
 * Stuns
