@@ -34,6 +34,8 @@ _Slow Motion_: (C) 20s cooldown. 2 seconds of slow motion.
 * **Passive**: Player receives iframes during dives.
 * **Activation**: _Golden Feet_ The player dives farther, run speed is increased, slide speed is increased, and has +2 wall flips per stunt.
 * **Ability**: A new stunt?
+* Double jump?
+* Zero accuracy penalty on movement?
 
 # Nitrophiliac
 * **Passive**: Gaining style with grenade damage reduces the timer on _Grenade_.
