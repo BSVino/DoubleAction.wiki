@@ -39,3 +39,34 @@ _Slow Motion_: (C) 20s cooldown. 2 seconds of slow motion.
 * **Passive**: Gaining style with grenade damage reduces the timer on _Grenade_.
 * **Activation**: _Golden Grenade_ Your next grenade deals Golden Damage.
 * **Active**: _Grenade_ (G) 2 charges, 10s recharge. Throw a grenade.
+
+
+# Ability brainstorm
+Let's list all the abilities we can think of that would have gameplay affects
+
+## Passive abilities
+* Faster run speed
+* Longer dive float
+* Longer slide time
+* Higher jump
+* Extra dive
+* Faster reload
+* Never have to reload
+* Less recoil
+* Higher bullet damage
+* More health
+* Higher brawl damage
+* Faster brawl rate
+* Faster shoot rate
+* More boost from nades
+* Less damage from nades
+* More nades
+
+## Activated abilities
+* Total nade invulnerability for n time
+* Full heal
+* Mad fire rate increase
+* Pull out a special gun for one clip (machine gun)
+* Super slow
+* Falcon PAWNCH
+* Go invisible
