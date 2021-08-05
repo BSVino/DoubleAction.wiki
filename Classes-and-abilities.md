@@ -1,4 +1,10 @@
-All classes: 2 seconds of slowmo on a cooldown. Accruing style removes some of the cooldown
+All classes have:
+
+* the same slowmo ability (below)
+* one class-specific passive
+* one class-specific ability on G
+
+_Slow Motion_: 20s cooldown. (Press C) 2 seconds of slow motion. Every 10 style points accrued reduces the cooldown by 1 second.
 
 # Marksman
 * **Passive**: Improved weapon accuracy, reduced recoil, faster reload
