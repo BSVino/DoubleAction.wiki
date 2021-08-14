@@ -10,6 +10,7 @@ Cement ourselves in the halls of legend with the kickassingest old school mod th
 1. Health bars (Floats above enemy heads overwatch style. Shown only for players you have vision of. If you don't deal or take damage from them for 5 seconds, it fades to 50% transparency)
 1. A catch-up mechanic. If player 1 has X style > player 2 with Y style then player 2 gets a style multiple for shooting player 1 equal to std::max(X-Y-S, 0)*K where S and K are designer-tunable values in cvars.
 1. Turn VAC on?
+1. Unlimited bullets on superfall (no reloading)
 
 ## Doves of Fury
 
