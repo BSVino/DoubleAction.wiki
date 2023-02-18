@@ -69,3 +69,5 @@ probably can't swing any real physical animation stuff on unlicensed source 1, b
 hm. kinda makes ya wonder if you could get hooked up with s2
 
 **PT3PRO — Today at 8:38 PM** a speedrunning mode would be dope
+
+Shooting people in the back should do nearly zero damage
