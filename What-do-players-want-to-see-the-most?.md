@@ -71,3 +71,7 @@ hm. kinda makes ya wonder if you could get hooked up with s2
 **PT3PRO — Today at 8:38 PM** a speedrunning mode would be dope
 
 Shooting people in the back should do nearly zero damage
+
+on a superfall, the player triggers an isSuperfalling bool - when that bool is flicked true, check the last player they damaged, and the last player that damaged them, and use that to:
+ - If a player superfalls and you let them, you bastard
+ - If you superfall and then they jump after you, vendetta
